@@ -1,1 +1,4 @@
-# lona121976.github.io
+# PC Backup
+A personal tool that backs up its owner's computer to their own Google Drive.
+
+[Privacy policy](privacy)
